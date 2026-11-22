@@ -1,38 +1,34 @@
 {
- "data": "2026-11-18T10:43:56Z",
- "titulo": "BTC perto de US$ 64 mil à espera da ata do Fed",
- "texto": "O bitcoin está perto de US$ 64.300 nesta quarta, com queda de cerca de 1% em 24 horas, e o ether segue perto de US$ 1.800; o índice de medo e ganância marcou 11, o sexto dia seguido em medo extremo. Os ETFs à vista voltaram a ter saídas: cerca de US$ 240 milhões nos de bitcoin (a maior parte no IBIT, da BlackRock) e US$ 29 milhões nos de ether no último dado. O balanço forte da Nvidia e as vendas no varejo dos EUA acima do esperado não tiraram o foco do principal peso: a aposta de que o Fed volte a subir juros, reforçada por um dirigente que falou em várias altas até a primavera de 2027. A estatística histórica do app não pôde ser consultada nesta atualização; veja os números de situações parecidas direto no app, lembrando que são dados do passado e não garantia.",
+ "data": "2026-11-22T10:44:57Z",
+ "titulo": "BTC volta a rondar US$ 59 mil após semana de forte queda",
+ "texto": "O bitcoin está perto de US$ 59 mil neste domingo e o ether perto de US$ 1.660, com algum alívio nas últimas horas depois de uma semana dura: na sexta o BTC caiu abaixo de US$ 59 mil pela primeira vez desde julho, com perda de quase 14% na semana. Os ETFs à vista seguiram com saídas pesadas: cerca de US$ 1,25 bilhão nos de bitcoin e US$ 222 milhões nos de ether entre 16 e 20/11, com a maior saída diária do IBIT, da BlackRock, desde o lançamento na quinta. O clima segue de cautela, com o mercado à espera da decisão de juros do Fed em dezembro, mineradores pressionados pelo preço abaixo do custo de produção e a notícia de que hackers da Binance começaram a lavar parte das moedas roubadas. A estatística histórica do app não pôde ser consultada nesta atualização; veja os números de situações parecidas direto no app, lembrando que são dados do passado e não garantia.",
  "pontos": [
-  "Hoje (18/11), 16h de Brasília: ata da reunião do Fed de 27 e 28/10; o tom sobre novas altas de juros pode mexer com o bitcoin no fim da tarde.",
-  "Fluxo dos ETFs: as saídas continuam; uma virada para entradas seria um sinal de alívio, mais saídas mantêm a pressão.",
-  "Níveis citados pelo mercado: a mínima do fim de semana, perto de US$ 62 mil, e a região de US$ 66 mil; um analista da Schwab cita US$ 85 mil como o nível que confirmaria uma alta duradoura.",
-  "Desbloqueios de tokens: ZRO (LayerZero) em 20/11, cerca de US$ 34 milhões, e MON em 24/11, o maior do mês; desbloqueios grandes podem pressionar o preço dessas moedas.",
-  "Próximas datas: falas de dirigentes do Fed ao longo da semana, inflação do Japão em 20/11 e decisão de juros do Fed em 09/12."
+  "Fluxo dos ETFs na segunda (23/11): novembro já soma cerca de US$ 3,6 bilhões de saídas nos de bitcoin; uma virada para entradas seria sinal de alívio.",
+  "Quarta (25/11), 10h30 de Brasília: inflação PCE de outubro nos EUA, dado acompanhado pelo Fed; na quinta (26/11) o mercado americano fecha pelo feriado de Ação de Graças, o que costuma reduzir o volume.",
+  "Mineração: o JPMorgan estima o custo de produção do BTC perto de US$ 86 mil, e um ajuste de dificuldade de cerca de +9% é esperado perto de 27/11, o que aperta mais as mineradoras.",
+  "Desbloqueios de tokens nesta semana em MON (Monad), XPL (Plasma), HUMA e SOON; desbloqueios grandes podem pressionar o preço dessas moedas.",
+  "Próximas datas do Fed: emprego dos EUA em 04/12 e decisão de juros em 09/12, com o mercado apostando mais em alta do que em corte."
  ],
  "fontes": [
   {
-   "nome": "CryptoTicker – Bitcoin antes da ata do Fed, índice de medo em 11 (18/11)",
-   "url": "https://cryptoticker.io/en/bitcoin-price-fed-minutes-extreme-fear/"
+   "nome": "CoinCodex – Atualização do mercado (22/11)",
+   "url": "https://coincodex.com/article/95777/daily-market-update-for-november-22-2026/"
   },
   {
-   "nome": "KuCoin News (dados Farside) – Saídas dos ETFs de bitcoin e ether",
-   "url": "https://www.kucoin.com/news/flash/us-bitcoin-and-ethereum-spot-etfs-recorded-net-outflows-of-239-9m-and-29-1m-on-nov-17"
+   "nome": "World Today Journal (Yahoo Finance/Investing.com) – Bitcoin abaixo de US$ 60 mil no domingo",
+   "url": "https://world-today-journal.com/bitcoin-traded-below-60000-dollars-on-sunday-morning/"
   },
   {
-   "nome": "CoinDesk – Bitcoin, varejo dos EUA, Nvidia e Fed (17/11)",
-   "url": "https://www.coindesk.com/business/2026/11/17/live-updates-bitcoin-holds-near-usd64-000-as-tech-slides-ahead-of-nvidia-earnings"
+   "nome": "crypto.news (dados Farside) – Saídas semanais dos ETFs de bitcoin e ether",
+   "url": "https://crypto.news/bitcoin-ether-etf-outflows-nov-16-20-2026/"
   },
   {
-   "nome": "Pickaxe – Análise do mercado cripto (18/11)",
-   "url": "https://www.pickaxe.io/resources/news/crypto-markets-hold-steady-on-nov-18-2026-with-sol-surge"
+   "nome": "The Block – JPMorgan, mineradoras, hack da Binance e desbloqueios (20/11)",
+   "url": "https://www.theblock.co/newsletters/the-daily/2026-11-20-jpmorgan-bitcoin-price-drop-miners-senate-passes-death-bets-act-more-crypto-news-444786"
   },
   {
-   "nome": "Altcoin Buzz – Agenda da semana (varejo, ata do Fed, Nvidia)",
-   "url": "https://www.altcoinbuzz.io/us-retail-sales-fed-minutes-nvidia-earnings-crypto-week-november-2026"
-  },
-  {
-   "nome": "Bittime – Desbloqueios de tokens em novembro de 2026",
-   "url": "https://www.bittime.com/en/blog/token-unlock-november-2026"
+   "nome": "FatTail – Reunião do Fed de dezembro e agenda de dados",
+   "url": "https://fattail.ai/december-fed-meeting-2026/"
   }
  ]
 }
