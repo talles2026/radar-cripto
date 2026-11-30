@@ -1,38 +1,30 @@
 {
- "data": "2026-11-29T10:45:00Z",
- "titulo": "BTC perto de US$ 59 mil após mês de saídas recordes",
- "texto": "O bitcoin passa o domingo praticamente estável, perto de US$ 59,5 mil, mas acumula queda de cerca de 27% em 30 dias; o ether está perto de US$ 1.650. Os ETFs de bitcoin nos EUA tiveram oito pregões seguidos de saídas (US$ 1,64 bilhão só na semana do feriado) e fecham novembro com resgate recorde de US$ 5,78 bilhões, enquanto os de ether somam nove dias de saídas. O índice de medo e ganância está em 11, medo extremo, e o mercado segue na defensiva antes da decisão do Fed em 9 de dezembro, que deve subir os juros. A estatística histórica do app não pôde ser consultada nesta atualização; veja os números de situações parecidas direto no app, lembrando que são dados do passado e não garantia.",
+ "data": "2026-11-30T10:43:47Z",
+ "titulo": "BTC volta a US$ 60 mil, mas ETFs fecham mês no vermelho",
+ "texto": "O bitcoin começa a segunda-feira perto de US$ 60 mil, com leve alta de cerca de 1% em 24 horas, e o ether está perto de US$ 1.670; mesmo assim, o BTC caiu cerca de 12% na semana e 56% das moedas estão no prejuízo, nível acima do visto na época da FTX. Os ETFs de bitcoin nos EUA tiveram oito pregões seguidos de saídas e somam resgate recorde de US$ 5,78 bilhões em novembro, e os de ether acumulam nove dias de saídas. O clima segue defensivo antes da reunião do Fed de 8 e 9 de dezembro, em que o mercado dá como quase certa uma alta de 0,25 ponto nos juros. A estatística histórica do app não pôde ser consultada nesta atualização; veja os números de situações parecidas direto no app, lembrando que são dados do passado e não garantia.",
  "pontos": [
-  "Hoje (29/11): desbloqueios de tokens de FF (cerca de US$ 20 milhões), XAN, NIGHT e AI; desbloqueios grandes costumam pressionar o preço dessas moedas.",
-  "30/11: a rede Sophon (SOPH) encerra sua mainnet; quem tem fundos lá deve retirá-los antes.",
-  "1º e 2/12: dados de emprego nos EUA (vagas JOLTS, ISM industrial e ADP). 4/12, 10h30 de Brasília: payroll de novembro (projeção de 90 mil vagas, desemprego de 4,1%).",
-  "9/12, 16h de Brasília: decisão de juros do Fed, hoje entre 3,75% e 4,00%; o mercado vê alta de 0,25 ponto como quase certa. Inflação PCE de outubro veio em 3,8% ao ano (núcleo 3,3%).",
-  "10/12: inflação ao consumidor (CPI) de novembro nos EUA. Fique de olho também se os ETFs voltam a ter entradas."
+  "Hoje (30/11), no fechamento: a MSCI tira a Strategy (MSTR) do seu índice global e a Metaplanet do índice de small caps, o que pode gerar vendas forçadas dessas ações ligadas ao bitcoin.",
+  "1º/12: ISM industrial e vagas JOLTS nos EUA (12h de Brasília) e audiência em Abu Dhabi sobre o hack da Binance. 2/12: ADP e desbloqueio de cerca de US$ 42 milhões em MEMECORE.",
+  "4/12, 10h30 de Brasília: payroll de novembro (projeção de 90 mil vagas e desemprego de 4,1%), último grande dado de emprego antes do Fed.",
+  "8 e 9/12: decisão de juros do Fed; a dúvida é se a alta será de 0,25 ou 0,5 ponto. 6/12: desbloqueio de cerca de US$ 36 milhões em GRAM.",
+  "Fique de olho se os ETFs de bitcoin e ether voltam a ter entradas no início de dezembro; isso seria um sinal de alívio."
  ],
  "fontes": [
   {
-   "nome": "crypto.news – Bitcoin chegou ao fundo com saídas recordes de US$ 5,78 bi? (29/11)",
-   "url": "https://crypto.news/bitcoin-price-etf-outflows-market-bottom/"
+   "nome": "CoinDesk – Dados de emprego, saída da Strategy da MSCI: a semana no cripto (30/11)",
+   "url": "https://www.coindesk.com/markets/2026/11/30/u-s-jobs-strategy-exits-msci-nasdaq-extends-hours-crypto-week-ahead"
   },
   {
-   "nome": "CoinAlertNews – Saídas dos ETFs de bitcoin e ether (28/11)",
-   "url": "https://coinalertnews.com/news/2026/11/28/bitcoin-etf-outflows-nft-sales"
+   "nome": "CoinCodex – Resumo diário do mercado (30/11)",
+   "url": "https://coincodex.com/article/96161/daily-market-update-for-november-30-2026/"
   },
   {
-   "nome": "Business Upturn – Bitcoin perto de US$ 59 mil (29/11)",
-   "url": "https://businessupturn.com/usa/money/cryptocurrency/bitcoin-price-hovers-near-59-000-as-investor-losses-fuel-market-bottom-debate/"
+   "nome": "crypto.news – Bitcoin retoma US$ 60 mil com 56% da oferta no prejuízo (30/11)",
+   "url": "https://crypto.news/bitcoin-price-prediction-72k-rally-supply-in-loss/"
   },
   {
-   "nome": "Coin Gabbar – Agenda de dados dos EUA antes do Fed (29/11)",
-   "url": "https://coingabbar.com/en/fed-rate-decision-december-jobs-data-week-bitcoin-watch"
-  },
-  {
-   "nome": "Market Review – Fed entra em período de silêncio antes de dezembro (28/11)",
-   "url": "https://www.marketreview.com/news/fed-december-2026-blackout/"
-  },
-  {
-   "nome": "Bitcoin Sistemi – Desbloqueios de tokens da semana",
-   "url": "https://en.bitcoinsistemi.com/watch-out-major-token-unlocks-are-coming-for-16-altcoins-this-week-here-s-the-day-by-day-hour-by-hou/"
+   "nome": "Goodman Macro – Fluxo dos ETFs de bitcoin e ether (29/11)",
+   "url": "https://www.goodman-macro.com/en/articles/20261129-crypto-flows/"
   }
  ]
 }
