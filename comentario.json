@@ -1,30 +1,17 @@
 {
- "data": "2026-11-30T10:43:47Z",
- "titulo": "BTC volta a US$ 60 mil, mas ETFs fecham mês no vermelho",
- "texto": "O bitcoin começa a segunda-feira perto de US$ 60 mil, com leve alta de cerca de 1% em 24 horas, e o ether está perto de US$ 1.670; mesmo assim, o BTC caiu cerca de 12% na semana e 56% das moedas estão no prejuízo, nível acima do visto na época da FTX. Os ETFs de bitcoin nos EUA tiveram oito pregões seguidos de saídas e somam resgate recorde de US$ 5,78 bilhões em novembro, e os de ether acumulam nove dias de saídas. O clima segue defensivo antes da reunião do Fed de 8 e 9 de dezembro, em que o mercado dá como quase certa uma alta de 0,25 ponto nos juros. A estatística histórica do app não pôde ser consultada nesta atualização; veja os números de situações parecidas direto no app, lembrando que são dados do passado e não garantia.",
+ "data": "2026-12-01T10:45:00Z",
+ "titulo": "BTC segura US$ 60 mil após pior novembro em anos",
+ "texto": "O bitcoin começa dezembro perto de US$ 60,4 mil, com leve alta de cerca de 0,6% em 24 horas, e o ether sobe cerca de 1,4%, para perto de US$ 1.696; mesmo assim, o BTC fechou novembro com queda de cerca de 22% e o índice de medo e ganância está em 11, nível de medo extremo. Os ETFs de bitcoin nos EUA tiveram mais uma saída de US$ 423,5 milhões em 30/11 e os de ether, de US$ 130,7 milhões, fechando um mês de resgates recordes. O clima segue defensivo antes do payroll de sexta e da reunião do Fed de 8 e 9 de dezembro, em que o mercado vê cerca de 95% de chance de nova alta de 0,25 ponto nos juros. A estatística histórica do app não pôde ser consultada nesta atualização; veja os números de situações parecidas direto no app, lembrando que são dados do passado e não garantia.",
  "pontos": [
-  "Hoje (30/11), no fechamento: a MSCI tira a Strategy (MSTR) do seu índice global e a Metaplanet do índice de small caps, o que pode gerar vendas forçadas dessas ações ligadas ao bitcoin.",
-  "1º/12: ISM industrial e vagas JOLTS nos EUA (12h de Brasília) e audiência em Abu Dhabi sobre o hack da Binance. 2/12: ADP e desbloqueio de cerca de US$ 42 milhões em MEMECORE.",
-  "4/12, 10h30 de Brasília: payroll de novembro (projeção de 90 mil vagas e desemprego de 4,1%), último grande dado de emprego antes do Fed.",
-  "8 e 9/12: decisão de juros do Fed; a dúvida é se a alta será de 0,25 ou 0,5 ponto. 6/12: desbloqueio de cerca de US$ 36 milhões em GRAM.",
-  "Fique de olho se os ETFs de bitcoin e ether voltam a ter entradas no início de dezembro; isso seria um sinal de alívio."
+  "Hoje (1º/12), 12h de Brasília: índice ISM da indústria dos EUA. Também hoje a Ripple liberou 1 bilhão de XRP do escrow mensal.",
+  "2/12: dado de emprego privado ADP (10h15 de Brasília) e desbloqueio de cerca de 101,6 milhões de tokens BTW (Bitway), cerca de 3,3% da oferta em circulação.",
+  "4/12, 10h30 de Brasília: payroll de novembro, último grande dado de emprego antes do Fed; no mesmo dia vencem opções semanais na Deribit.",
+  "9/12, 16h de Brasília: decisão de juros do Fed com novas projeções; uma alta de 0,25 ponto já é amplamente esperada, então o tom do comunicado pode pesar mais.",
+  "Fique de olho se os ETFs de bitcoin e ether param de ter saídas; seria um primeiro sinal de alívio depois de novembro."
  ],
  "fontes": [
-  {
-   "nome": "CoinDesk – Dados de emprego, saída da Strategy da MSCI: a semana no cripto (30/11)",
-   "url": "https://www.coindesk.com/markets/2026/11/30/u-s-jobs-strategy-exits-msci-nasdaq-extends-hours-crypto-week-ahead"
-  },
-  {
-   "nome": "CoinCodex – Resumo diário do mercado (30/11)",
-   "url": "https://coincodex.com/article/96161/daily-market-update-for-november-30-2026/"
-  },
-  {
-   "nome": "crypto.news – Bitcoin retoma US$ 60 mil com 56% da oferta no prejuízo (30/11)",
-   "url": "https://crypto.news/bitcoin-price-prediction-72k-rally-supply-in-loss/"
-  },
-  {
-   "nome": "Goodman Macro – Fluxo dos ETFs de bitcoin e ether (29/11)",
-   "url": "https://www.goodman-macro.com/en/articles/20261129-crypto-flows/"
-  }
+  {"nome": "CoinCodex – Resumo diário do mercado (1º/12)", "url": "https://coincodex.com/article/96234/daily-market-update-for-december-01-2026/"},
+  {"nome": "KuCoin News – Saídas dos ETFs de bitcoin e ether em 30/11", "url": "https://www.kucoin.com/news/flash/u-s-bitcoin-and-ethereum-spot-etfs-recorded-net-outflows-of-423-5m-and-130-7m-on-november-30"},
+  {"nome": "CryptoTicker – Semana do bitcoin: datas-chave até 6/12", "url": "https://cryptoticker.io/en/bitcoin-week-ahead-november-30-december-6-2026/"}
  ]
 }
