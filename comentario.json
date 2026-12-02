@@ -1,17 +1,17 @@
 {
- "data": "2026-12-01T10:45:00Z",
- "titulo": "BTC segura US$ 60 mil após pior novembro em anos",
- "texto": "O bitcoin começa dezembro perto de US$ 60,4 mil, com leve alta de cerca de 0,6% em 24 horas, e o ether sobe cerca de 1,4%, para perto de US$ 1.696; mesmo assim, o BTC fechou novembro com queda de cerca de 22% e o índice de medo e ganância está em 11, nível de medo extremo. Os ETFs de bitcoin nos EUA tiveram mais uma saída de US$ 423,5 milhões em 30/11 e os de ether, de US$ 130,7 milhões, fechando um mês de resgates recordes. O clima segue defensivo antes do payroll de sexta e da reunião do Fed de 8 e 9 de dezembro, em que o mercado vê cerca de 95% de chance de nova alta de 0,25 ponto nos juros. A estatística histórica do app não pôde ser consultada nesta atualização; veja os números de situações parecidas direto no app, lembrando que são dados do passado e não garantia.",
+ "data": "2026-12-02T10:45:00Z",
+ "titulo": "BTC volta a ficar abaixo de US$ 60 mil com saída de ETFs",
+ "texto": "O bitcoin começa esta quarta perto de US$ 59,9 mil, queda de cerca de 0,9% em 24 horas, e o ether cai cerca de 1,6%, para perto de US$ 1.669; o valor total do mercado cripto recuou para cerca de US$ 2,05 trilhões. Os ETFs de bitcoin nos EUA tiveram nova saída de US$ 314 milhões em 1º/12, puxada por US$ 398 milhões de resgates no IBIT da BlackRock, somando cerca de US$ 738 milhões em dois pregões; nos ETFs de ether a saída foi pequena, de US$ 0,5 milhão. O clima segue cauteloso antes do relatório de emprego dos EUA na sexta e da reunião do Fed na semana que vem, num cenário em que parte dos dirigentes já defendeu subir os juros. A estatística histórica do app não pôde ser consultada nesta atualização; veja os números de situações parecidas direto no app, lembrando que são dados do passado e não garantia.",
  "pontos": [
-  "Hoje (1º/12), 12h de Brasília: índice ISM da indústria dos EUA. Também hoje a Ripple liberou 1 bilhão de XRP do escrow mensal.",
-  "2/12: dado de emprego privado ADP (10h15 de Brasília) e desbloqueio de cerca de 101,6 milhões de tokens BTW (Bitway), cerca de 3,3% da oferta em circulação.",
-  "4/12, 10h30 de Brasília: payroll de novembro, último grande dado de emprego antes do Fed; no mesmo dia vencem opções semanais na Deribit.",
-  "9/12, 16h de Brasília: decisão de juros do Fed com novas projeções; uma alta de 0,25 ponto já é amplamente esperada, então o tom do comunicado pode pesar mais.",
-  "Fique de olho se os ETFs de bitcoin e ether param de ter saídas; seria um primeiro sinal de alívio depois de novembro."
+  "4/12 (sexta), 10h30 de Brasília: relatório de emprego (payroll) de novembro nos EUA; em outubro foram criadas 165 mil vagas e o desemprego ficou em 4,1%.",
+  "8 e 9/12: reunião do Fed, com decisão de juros no dia 9; os juros estão entre 3,75% e 4% e dois dirigentes já votaram por alta em outubro.",
+  "9/12: a bolsa de Abu Dhabi deve listar o ETF de bitcoin GBTC, da Grayscale.",
+  "10/12, 10h30 de Brasília: inflação ao consumidor (CPI) de novembro nos EUA.",
+  "Fique de olho se as saídas dos ETFs de bitcoin diminuem; nos de ether elas já ficaram perto de zero em 1º/12."
  ],
  "fontes": [
-  {"nome": "CoinCodex – Resumo diário do mercado (1º/12)", "url": "https://coincodex.com/article/96234/daily-market-update-for-december-01-2026/"},
-  {"nome": "KuCoin News – Saídas dos ETFs de bitcoin e ether em 30/11", "url": "https://www.kucoin.com/news/flash/u-s-bitcoin-and-ethereum-spot-etfs-recorded-net-outflows-of-423-5m-and-130-7m-on-november-30"},
-  {"nome": "CryptoTicker – Semana do bitcoin: datas-chave até 6/12", "url": "https://cryptoticker.io/en/bitcoin-week-ahead-november-30-december-6-2026/"}
+  {"nome": "CoinCodex – Resumo diário do mercado (2/12)", "url": "https://coincodex.com/article/96302/daily-market-update-for-december-02-2026"},
+  {"nome": "CoinTurk – Saídas dos ETFs de bitcoin e ether em 1º/12", "url": "https://en.coin-turk.com/bitcoin-etfs-see-314-million-outflows-ethereum-funds-nearly-flat-in-december-start/"},
+  {"nome": "crypto.news – O que o relatório de emprego de 4/12 pode mudar para o bitcoin", "url": "https://crypto.news/what-the-dec-4-us-jobs-report-could-change-for-bitcoin/"}
  ]
 }
