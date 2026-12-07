@@ -1,21 +1,34 @@
 {
- "data": "2026-12-03T10:55:00Z",
- "titulo": "Alerta sobre criptografia derruba BTC para US$ 53 mil",
- "texto": "O bitcoin chegou a cair até 11% nesta quinta, para cerca de US$ 52,2 mil, o menor nível em oito meses, e o ether recuou cerca de 8%, para perto de US$ 1.526. O gatilho foi um alerta do governo dos EUA (NSA e outros órgãos) de que descobertas de empresas de IA afetam alguns sistemas de criptografia em uso, seguido de um apelo de Amazon, Apple, Google, Microsoft, OpenAI, Anthropic e outras para adotar criptografia resistente a computadores quânticos; as próprias autoridades disseram que não há ameaça imediata e ampla, e não há evidência pública de risco prático para o bitcoin. A queda gerou mais de US$ 1,7 bilhão em liquidações em 24 horas, quase todas de posições compradas, e os ETFs de ether nos EUA somam 12 pregões seguidos de saída. A estatística histórica do app não pôde ser consultada nesta atualização; veja os números de situações parecidas direto no app, lembrando que são dados do passado e não garantia.",
+ "data": "2026-12-07T10:44:05Z",
+ "titulo": "BTC volta a US$ 48 mil após tombo abaixo de US$ 41 mil",
+ "texto": "O bitcoin despencou no sábado (5/12) até cerca de US$ 40,8 mil, o menor nível desde fevereiro de 2024, e depois se recuperou: na manhã desta segunda estava perto de US$ 48,2 mil, alta de cerca de 10% em 24 horas, mas ainda uns 21% abaixo de uma semana atrás; o ether voltou para perto de US$ 1.430. A queda veio da soma do medo com a segurança da criptografia, da venda em ações de IA e de um relatório de emprego fraco nos EUA (perda de 6 mil vagas em novembro), e a recuperação de domingo coincidiu com declarações de OpenAI e Anthropic minimizando o risco quântico. O clima segue de medo extremo (índice Fear & Greed em 8) e os ETFs de bitcoin perderam cerca de US$ 1,8 bilhão em cinco pregões até sexta. A estatística histórica do app não pôde ser consultada nesta atualização; veja os números de situações parecidas direto no app, lembrando que são dados do passado e não garantia.",
  "pontos": [
-  "Volatilidade alta: em dias de notícia forte, alavancagem pode ser liquidada rápido; as liquidações de hoje foram 90% de posições compradas.",
-  "Acompanhe novas declarações de desenvolvedores do bitcoin e das empresas de tecnologia sobre o alerta de criptografia; até agora ninguém mostrou um ataque prático ao bitcoin.",
-  "4/12 (sexta): relatório de emprego (payroll) de novembro nos EUA.",
-  "8 e 9/12: reunião do Fed, com decisão de juros no dia 9; o mercado discute até a chance de alta.",
-  "Fluxo dos ETFs: os de bitcoin tiveram saída de US$ 314 milhões em 1º/12 e os de ether perderam US$ 8,2 milhões em 2/12."
+  "9/12 (quarta): decisão de juros do Fed; o mercado precifica cerca de 95% de chance de ALTA de 0,25 ponto, para 4%–4,25%.",
+  "10/12 (quinta): inflação ao consumidor (CPI) de novembro nos EUA, segundo a agenda da KuCoin.",
+  "Volatilidade recorde: em quedas e repiques de 10% num dia, posições alavancadas podem ser liquidadas rápido.",
+  "Fluxo dos ETFs: na sexta (4/12) saíram US$ 535,7 milhões dos de bitcoin e US$ 70 milhões dos de ether; veja se a saída continua nesta semana.",
+  "Acompanhe novas notícias sobre o alerta de criptografia e IA; até agora ninguém mostrou ataque prático ao bitcoin."
  ],
  "fontes": [
-  {"nome": "CoinDesk – Governo dos EUA pede pressa na criptografia pós-quântica; bitcoin cai a US$ 52 mil", "url": "https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000"},
-  {"nome": "CoinDesk – O alerta de segurança dos EUA e a matemática do bitcoin", "url": "https://www.coindesk.com/tech/2026/12/03/u-s-says-ai-discoveries-affect-cryptography-in-use-is-bitcoin-s-math-at-risk"},
-  {"nome": "Reuters (via KFGO) – Criptos caem após alerta de empresas de tecnologia", "url": "https://kfgo.com/2026/12/03/crypto-prices-sink-as-us-tech-companies-sound-quantum-security-alarm/"},
-  {"nome": "PiQ – Bitcoin cai 11,9% em 24h; liquidações (dados CoinGlass)", "url": "https://piqmarkets.com/story/bitcoin-falls-11-9-over-24-hours-to-about-53-800-after-quantum-warning"},
-  {"nome": "BozokMedia – ETFs de ether têm 12º pregão seguido de saída", "url": "https://www.bozokmedia.com/en/business/2026/12/03/us-spot-ether-etfs-face-12th-consecutive-day-of-net-outflows-459066/"},
-  {"nome": "TFTC – Fluxo diário dos ETFs de bitcoin (dezembro)", "url": "https://www.tftc.io/bitcoin-etf-flows/december-2026"},
-  {"nome": "crypto.news – O relatório de emprego de 4/12 e o bitcoin", "url": "https://crypto.news/what-the-dec-4-us-jobs-report-could-change-for-bitcoin/"}
+  {
+   "nome": "Investors King – ETFs de bitcoin e ether têm saída de US$ 605,7 milhões na sexta",
+   "url": "https://investorsking.com/2026/12/07/u-s-spot-bitcoin-and-ether-etfs-post-605-7-million-in-friday-net-outflows/"
+  },
+  {
+   "nome": "KuCoin – Relatório diário do mercado cripto, 7/12/2026",
+   "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-7-2026"
+  },
+  {
+   "nome": "Motley Fool – Cripto sobe após OpenAI e Anthropic acalmarem temor de segurança",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/06/crypto-market-today-dec-6-crypto-rally-as-openai-and-anthropic-calm-crypto-security-fears/"
+  },
+  {
+   "nome": "Wisevoter – Bitcoin cai 16% para US$ 40.811 com ETFs fechados",
+   "url": "https://wisevoter.com/world/us/2026/12/06/bitcoin-falls-16-percent-us-etfs-closed"
+  },
+  {
+   "nome": "Cointelegraph – EUA perdem 6 mil vagas em novembro antes da decisão do Fed",
+   "url": "https://cointelegraph.com/news/us-economy-loses-6000-jobs-november-fed-rate-decision"
+  }
  ]
 }
