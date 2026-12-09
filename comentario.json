@@ -1,30 +1,22 @@
 {
- "data": "2026-12-08T10:43:39Z",
- "titulo": "BTC perto de US$ 47 mil à espera do Fed e da inflação",
- "texto": "O bitcoin passou a madrugada desta terça entre US$ 46,9 mil e US$ 47,6 mil, sem direção clara depois do repique do fim de semana, ainda cerca de 19% abaixo de uma semana atrás; o ether ficou perto de US$ 1.450. O clima segue de medo extremo (índice Fear & Greed em 7) e os ETFs continuam perdendo dinheiro: na segunda (7/12) saíram cerca de US$ 768 milhões dos fundos de bitcoin e US$ 78 milhões dos de ether, segundo dados da Lookonchain. As bolsas americanas também caíram na segunda (S&P 500 -1%, Nasdaq -1,5%), e o mercado se prepara para uma possível alta de juros nos EUA nesta quarta. A estatística histórica do app não pôde ser consultada nesta atualização; veja os números de situações parecidas direto no app, lembrando que são dados do passado e não garantia.",
+ "data": "2026-12-09T10:43:47Z",
+ "titulo": "Dia de Fed: BTC a US$ 47,5 mil e ETFs voltam a comprar",
+ "texto": "O bitcoin chegou a esta quarta perto de US$ 47,5 mil, praticamente estável em 24 horas, mas ainda cerca de 21% abaixo de uma semana atrás; o ether está perto de US$ 1.420. Um sinal de alívio veio dos ETFs de bitcoin nos EUA, que voltaram a receber dinheiro: cerca de US$ 214 milhões na segunda (7/12) e US$ 418 milhões na terça (8/12), depois de uma semana com saída de aproximadamente US$ 1,8 bilhão. O humor, porém, segue pessimista, e o mercado dá como quase certa (98% no Polymarket) uma alta de juros nos EUA hoje. A estatística histórica do app não pôde ser consultada nesta atualização; confira os números de situações parecidas direto no app, lembrando que são dados do passado e não garantia.",
  "pontos": [
-  "9/12 (quarta, 19h UTC / 16h de Brasília): decisão de juros do Fed; o mercado espera alta de 0,25 ponto, para 4%–4,25%, seguida da entrevista de Kevin Warsh.",
-  "10/12 (quinta): inflação ao consumidor (CPI) de novembro nos EUA; a expectativa citada é de 3,7% no ano.",
-  "Desbloqueios de tokens: STABLE (8/12, ~US$ 31 mi) e NAME (9/12, ~US$ 80 mi, mais que o valor em circulação) podem pressionar esses preços.",
-  "Binance retira os pares à vista de GLMR, GNS, HEI e MOVR em 22/12; quem tem essas moedas deve ficar atento.",
-  "Fluxo dos ETFs: a saída já passa de US$ 1,6 bilhão em sete dias no bitcoin; uma virada para entradas seria sinal de alívio."
+  "Hoje, 9/12, às 16h de Brasília (19h UTC): decisão de juros do Fed; a expectativa é de alta de 0,25 ponto, para 4%–4,25%, com entrevista de Kevin Warsh às 16h30. Costuma trazer movimentos bruscos.",
+  "Quinta, 10/12: inflação ao consumidor (CPI) de novembro nos EUA; a expectativa citada é de 3,7% no ano e 2,9% no núcleo.",
+  "Fluxo dos ETFs de bitcoin: depois de dois dias de entrada, vale ver se a compra continua após o Fed.",
+  "Desbloqueios de tokens: NAME hoje (~US$ 80 milhões, mais que o valor em circulação) e PUMP em 12/12 (~US$ 19 milhões) podem pressionar esses preços.",
+  "Muito bitcoin foi enviado à Binance no começo de dezembro (115 mil BTC na primeira semana, segundo a CryptoQuant), o que costuma indicar disposição para vender."
  ],
  "fontes": [
   {
-   "nome": "KuCoin – Relatório diário do mercado cripto, 8/12/2026",
-   "url": "https://kucoin.com/news/articles/crypto-daily-market-report-december-8-2026"
+   "nome": "crypto.news – Bitcoin mira US$ 50 mil com entradas nos ETFs antes do Fed (9/12/2026)",
+   "url": "https://crypto.news/bitcoin-price-binance-inflows-fed-rate-decision/"
   },
   {
-   "nome": "CoinCodex – Atualização diária do mercado, 8/12/2026",
-   "url": "https://coincodex.com/article/96599/daily-market-update-for-december-08-2026"
-  },
-  {
-   "nome": "Gate – Relatório diário do mercado cripto, 8/12/2026",
-   "url": "https://www.gate.com/news/detail/gate-crypto-daily-market-report-december-8-2026-26141478"
-  },
-  {
-   "nome": "BitcoinWorld – ETFs de bitcoin e ether perdem US$ 845,7 milhões",
-   "url": "https://bitcoinworld.co.in/bitcoin-ethereum-etfs-845m-outflows-blackrock/"
+   "nome": "crypto.news – Mercado vê 97% de chance de alta do Fed (8/12/2026)",
+   "url": "https://crypto.news/bitcoin-fed-rate-hike-preview/"
   },
   {
    "nome": "CoinAlertNews – Desbloqueios de tokens e decisão do Fed nesta semana",
