@@ -1,26 +1,26 @@
 {
- "data": "2026-12-09T10:43:47Z",
- "titulo": "Dia de Fed: BTC a US$ 47,5 mil e ETFs voltam a comprar",
- "texto": "O bitcoin chegou a esta quarta perto de US$ 47,5 mil, praticamente estável em 24 horas, mas ainda cerca de 21% abaixo de uma semana atrás; o ether está perto de US$ 1.420. Um sinal de alívio veio dos ETFs de bitcoin nos EUA, que voltaram a receber dinheiro: cerca de US$ 214 milhões na segunda (7/12) e US$ 418 milhões na terça (8/12), depois de uma semana com saída de aproximadamente US$ 1,8 bilhão. O humor, porém, segue pessimista, e o mercado dá como quase certa (98% no Polymarket) uma alta de juros nos EUA hoje. A estatística histórica do app não pôde ser consultada nesta atualização; confira os números de situações parecidas direto no app, lembrando que são dados do passado e não garantia.",
+ "data": "2026-12-10T10:43:36Z",
+ "titulo": "Fed sobe juros e BTC volta a US$ 49 mil antes da inflação",
+ "texto": "O Fed subiu os juros dos EUA em 0,25 ponto ontem, para 4%–4,25%, por 12 votos a 0, e sinalizou mais altas em 2027; o bitcoin, que tinha voltado a passar de US$ 50 mil, recuou cerca de 3% e nesta quinta está perto de US$ 48,8 mil, ainda uns 17% abaixo de uma semana atrás. O ether ficou perto de US$ 1.470. Do lado positivo, os ETFs de bitcoin nos EUA somaram três dias seguidos de entrada, cerca de US$ 809 milhões de segunda a quarta, depois de uma semana com saída de quase US$ 1,8 bilhão. A estatística histórica do app não pôde ser consultada nesta atualização; confira no app o que aconteceu em situações parecidas, lembrando que são dados do passado e não garantia.",
  "pontos": [
-  "Hoje, 9/12, às 16h de Brasília (19h UTC): decisão de juros do Fed; a expectativa é de alta de 0,25 ponto, para 4%–4,25%, com entrevista de Kevin Warsh às 16h30. Costuma trazer movimentos bruscos.",
-  "Quinta, 10/12: inflação ao consumidor (CPI) de novembro nos EUA; a expectativa citada é de 3,7% no ano e 2,9% no núcleo.",
-  "Fluxo dos ETFs de bitcoin: depois de dois dias de entrada, vale ver se a compra continua após o Fed.",
-  "Desbloqueios de tokens: NAME hoje (~US$ 80 milhões, mais que o valor em circulação) e PUMP em 12/12 (~US$ 19 milhões) podem pressionar esses preços.",
-  "Muito bitcoin foi enviado à Binance no começo de dezembro (115 mil BTC na primeira semana, segundo a CryptoQuant), o que costuma indicar disposição para vender."
+  "Hoje, 10/12, às 10h30 de Brasília (13h30 UTC): inflação ao consumidor (CPI) de novembro nos EUA; a expectativa é de 3,7% no ano e 2,9% no núcleo. Número acima disso reforça juros mais altos e costuma pesar no cripto.",
+  "Sexta, 11/12: vencimento de opções de bitcoin; analistas da Bitfinex citam uma faixa implícita de US$ 44 mil a US$ 50,5 mil até lá.",
+  "Região de US$ 48 mil é apontada por analistas como suporte importante; acima, US$ 52 mil–55 mil aparecem como alvo se a inflação vier mais branda. São opiniões, não previsões certas.",
+  "Fluxo dos ETFs de bitcoin: vale ver se a entrada continua depois da alta de juros.",
+  "Um minerador da época de Satoshi movimentou 19.800 BTC (cerca de US$ 950 milhões, segundo a CryptoQuant); se parte for para corretoras, pode haver pressão de venda."
  ],
  "fontes": [
   {
-   "nome": "crypto.news – Bitcoin mira US$ 50 mil com entradas nos ETFs antes do Fed (9/12/2026)",
-   "url": "https://crypto.news/bitcoin-price-binance-inflows-fed-rate-decision/"
+   "nome": "CoinDesk – BTC volta a US$ 49 mil antes do CPI (10/12/2026)",
+   "url": "https://www.coindesk.com/markets/2026/12/10/bitcoin-falls-back-to-usd49-000-ahead-of-u-s-cpi-inflation-report"
   },
   {
-   "nome": "crypto.news – Mercado vê 97% de chance de alta do Fed (8/12/2026)",
-   "url": "https://crypto.news/bitcoin-fed-rate-hike-preview/"
+   "nome": "crypto.news – BTC abaixo de US$ 49 mil antes do CPI; ETFs somam US$ 809 milhões (10/12/2026)",
+   "url": "https://crypto.news/bitcoin-price-us-cpi-etf-inflows-price-prediction/"
   },
   {
-   "nome": "CoinAlertNews – Desbloqueios de tokens e decisão do Fed nesta semana",
-   "url": "https://coinalertnews.com/news/2026/12/06/major-token-unlocks-fed-decision"
+   "nome": "The Block – Bitcoin e ether devolvem ganhos com alta de juros do Fed (9/12/2026)",
+   "url": "https://www.theblock.co/news/markets/2026-12-09-bitcoin-ether-walk-back-gains-fed-raises-rates-despite-trump-demands-cuts-452807"
   }
  ]
 }
