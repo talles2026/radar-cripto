@@ -1,34 +1,42 @@
 {
- "data": "2026-12-14T10:45:00Z",
- "titulo": "BTC quebra 9 semanas de queda, mas medo segue extremo",
- "texto": "O bitcoin fechou a semana em cerca de US$ 47,6 mil, a primeira alta semanal desde outubro, encerrando uma sequência de nove semanas seguidas de queda; nesta segunda (14/12) de manhã recuava para perto de US$ 47,2 mil, e o ether estava em torno de US$ 1.470. O clima continua de medo extremo: o índice de medo e ganância marcou 6 de 100 hoje. Um sinal de alívio foi que os ETFs de bitcoin nos EUA tiveram entrada líquida de cerca de US$ 571 milhões na semana de 7 a 11/12, a primeira semana positiva depois de seis de saídas, embora com saídas na quinta e sexta. A estatística histórica do app não pôde ser consultada nesta atualização; confira no app o que aconteceu em situações parecidas, lembrando que são dados do passado e não garantia.",
+ "data": "2026-12-15T10:43:58Z",
+ "titulo": "BTC volta a cair e testa US$ 44 mil com medo extremo",
+ "texto": "O bitcoin devolveu o alívio do fim de semana e caiu de 5% a 8% em 24 horas, sendo negociado entre US$ 43,8 mil e US$ 44,6 mil nesta terça (15/12) de manhã, enquanto o ether recuou para perto de US$ 1.360–1.370. O clima é de medo extremo: o índice de medo e ganância marcou 5 de 100, e cerca de US$ 276 milhões em posições foram liquidadas em 24 horas, a maior parte de quem apostava na alta. Os ETFs de bitcoin nos EUA tiveram entrada de cerca de US$ 571 milhões na semana até 11/12, mas com saídas nos últimos dias, e os ETFs de ether somam 11 semanas seguidas de saídas. A estatística histórica do app não pôde ser consultada nesta atualização; confira no app o que aconteceu em situações parecidas, lembrando que são dados do passado e não garantia.",
  "pontos": [
-  "Faixa de preço: operadores citam suporte perto de US$ 46 mil e resistência perto de US$ 48 mil–48,7 mil (máxima do fim de semana).",
-  "Inflação ao produtor (PPI) dos EUA de novembro sai nesta semana (fontes divergem entre terça 15/12 e quarta 16/12); depois da alta de juros do Fed, dado forte pode pesar no cripto.",
-  "Terça (15/12): mesa-redonda da CFTC sobre negociação 24/7 e ativação da atualização Glamsterdam do Ethereum na rede de testes Hoodi.",
-  "Quinta (17/12): decisão de juros do Banco Central Europeu.",
-  "Fluxo dos ETFs de bitcoin e ether: ver se a entrada da semana passada continua; e atenção a incidentes como o ataque ao Hylo e a instabilidade na rede Conflux (saques de CFX pausados em algumas corretoras)."
+  "Hoje (15/12), 10h30 de Brasília: inflação ao produtor (PPI) dos EUA de novembro; a previsão é de queda de 0,2% no mês. Surpresa para cima pode pesar no cripto, já que o Fed subiu os juros em 9/12.",
+  "Quarta (16/12): vendas no varejo dos EUA de novembro e falas de dirigentes do Fed (Williams, Musalem e Bowman).",
+  "Quinta (17/12): decisões de juros do Banco Central Europeu e do Banco da Inglaterra; sexta (18/12): Banco do Japão. Há expectativa de altas de juros, o que costuma deixar o mercado mais cauteloso.",
+  "Fluxo dos ETFs: ver se as saídas recentes de bitcoin continuam e se o ether interrompe a sequência de 11 semanas de saídas.",
+  "Segurança e tokens: ataque ao Dymension (cerca de US$ 379 mil desviados) e desbloqueios de ARB, CRO, ZRO e PIEVERSE previstos para o meio da semana."
  ],
  "fontes": [
   {
-   "nome": "CryptoTicker – Fim da sequência de 9 semanas de queda; BTC a US$ 47,2 mil (14/12/2026)",
-   "url": "https://cryptoticker.io/en/losing-streak-ends-bitcoin-price-47200/"
+   "nome": "Bitcoin Sistemi – Dados gerais do mercado (15/12/2026)",
+   "url": "https://en.bitcoinsistemi.com/bitcoin-and-altcoins-continue-to-fall-here-s-the-general-market-data-tuesday-december-15/"
   },
   {
-   "nome": "The Library – Relatório da madrugada do mercado cripto (13–14/12/2026)",
-   "url": "https://thelibraryestate.com/cryptocurrency-markets-overnight-report-bitcoin-slips-in-early-monday-trading-after-the-weekly-close-ended-its-nine-week-losing-streak-dec-13-2026/"
+   "nome": "Crypto Times – BTC desliza para US$ 44,3 mil com medo extremo (15/12/2026)",
+   "url": "https://www.cryptotimes.io/2026/12/15/bitcoin-price-today-btc-slides-toward-44300-amid-extreme-fear-and-bearish-territory/"
   },
   {
-   "nome": "TradingView/Binance News – ETFs de bitcoin voltam a ter semana positiva (13/12/2026)",
-   "url": "https://www.tradingview.com/news/binance_news:f02beecab094b:0-bitcoin-retests-50-000-as-weekly-etf-flows-turn-positive-for-first-time-in-six-weeks/"
+   "nome": "crypto.news – 5 eventos que podem mexer no bitcoin (14 a 18/12/2026)",
+   "url": "https://crypto.news/bitcoin-price-inflation-fed-december-14-18/"
   },
   {
-   "nome": "The Crypto Basic – O que aconteceu no cripto em 13/12/2026",
-   "url": "https://thecryptobasic.com/2026/12/13/tcb-daily-edition-what-happened-in-crypto-on-december-13-2026/"
+   "nome": "FinScans – ETFs de bitcoin com entrada semanal de US$ 571 mi; ether com 11 semanas de saídas (14/12/2026)",
+   "url": "https://finscans.com/news/2026/12/14/bitcoin-etfs-post-571m-weekly-inflow-as-ether-outflows-hit"
   },
   {
-   "nome": "24/7 Wall St. – Bitcoin caiu 9 semanas seguidas (12/12/2026)",
-   "url": "https://247wallst.com/investing/cryptocurrency/2026/12/12/bitcoin-has-fallen-9-weeks-in-a-row-can-btc-avoid-a-record-10/"
+   "nome": "Motley Fool – Cripto cai com aversão a risco (14/12/2026)",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/14/crypto-market-today-dec-14-crypto-slides-as-risk-off-mood-prevails/"
+  },
+  {
+   "nome": "Coinidol – A semana cripto: bancos centrais, Ethereum e desbloqueios",
+   "url": "https://coinidol.com/crypto-week-ahead/"
+  },
+  {
+   "nome": "CoinGabbar – Notícias cripto de 15/12: queda, segurança e regulação",
+   "url": "https://www.coingabbar.com/en/crypto-news-dec-15-market-dip-security-and-regulation-updates"
   }
  ]
 }
