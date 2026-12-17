@@ -1,34 +1,34 @@
 {
- "data": "2026-12-16T10:44:09Z",
- "titulo": "BTC respira perto de US$ 45 mil, mas medo segue extremo",
- "texto": "Depois da forte queda de terça (15/12), que liquidou cerca de US$ 650 milhões a US$ 830 milhões em posições, a maioria de quem apostava na alta, o bitcoin se recuperou um pouco e era negociado perto de US$ 45 mil na madrugada desta quarta (16/12), cerca de 1% acima de 24 horas antes, e o ether voltou para perto de US$ 1.410. Mesmo assim, o clima continua de medo extremo: o índice de medo e ganância está em 6 de 100, a bolsa americana caiu ontem e os ETFs de bitcoin nos EUA tiveram três dias seguidos de saídas até 14/12. A inflação ao produtor (PPI) dos EUA de novembro veio com o núcleo acima do esperado, o que reforça a visão de que o Fed, que subiu os juros em 9/12, pode subir de novo em janeiro. A estatística histórica do app não pôde ser consultada nesta atualização; confira no app o que aconteceu em situações parecidas, lembrando que são dados do passado e não garantia.",
+ "data": "2026-12-17T10:44:29Z",
+ "titulo": "BTC volta aos US$ 45 mil, mas ETFs seguem saindo",
+ "texto": "O bitcoin se recuperou e era negociado perto de US$ 44,9 mil na manhã desta quinta (17/12), alta de 2,7% em 24 horas, e o ether estava em cerca de US$ 1.404 (+3,2%), mas o BTC ainda acumula queda de cerca de 31% em 30 dias. Os ETFs de bitcoin dos EUA perderam US$ 281,6 milhões na quarta (16/12), o quinto pregão seguido de saídas (cerca de US$ 1,06 bilhão no total), e os de ether perderam US$ 12 milhões. O clima ainda é de medo extremo (índice em 9 de 100, segundo a CoinGlass), depois de o Fed subir os juros em 9/12 e sinalizar que eles podem subir mais em 2027. A estatística histórica do app não pôde ser consultada hoje; confira no app, lembrando que são dados do passado e não garantia.",
  "pontos": [
-  "Hoje (16/12), 10h30 de Brasília: vendas no varejo dos EUA de novembro (previsão de estabilidade). Também vencem opções de BTC na Deribit.",
-  "Quinta (17/12): decisões de juros do Banco Central Europeu e do Banco da Inglaterra; sexta (18/12): Banco do Japão, com expectativa de alta para 1,5%. Juros subindo no mundo costumam deixar o cripto mais cauteloso.",
-  "Sexta (18/12): vencimento maior de opções de BTC na Deribit (cerca de 32,7 mil BTC); o grande vencimento do ano é em 25/12.",
-  "Fluxo dos ETFs: ver se as saídas de bitcoin e ether dos últimos dias continuam.",
-  "Desbloqueios de tokens: ARB hoje (16/12), CRO e SPK amanhã (17/12), ZRO e BR no sábado (20/12). Atenção também a golpes de phishing após o vazamento de dados de clientes da Trezor."
+  "Hoje (17/12): pedidos de seguro-desemprego nos EUA (10h30 de Brasília) e decisões de juros do Banco Central Europeu e do Banco da Inglaterra.",
+  "Sexta (18/12): decisão de juros do Banco do Japão.",
+  "Fluxo dos ETFs: ver se a sequência de cinco dias de saídas do bitcoin é interrompida.",
+  "Desbloqueios de tokens: CRO e SPK hoje (17/12); ZRO e BR no domingo (20/12).",
+  "Próxima reunião do Fed: 26 e 27 de janeiro de 2027."
  ],
  "fontes": [
   {
-   "nome": "CoinLab – Bitcoin hoje, resumo de 16/12/2026",
-   "url": "https://coinlab.info/en/"
+   "nome": "TechBullion – Mercado cripto hoje (17/12/2026)",
+   "url": "https://techbullion.com/crypto-markets-today-bitcoin-45000-etf-outflows-17-december-2026/"
   },
   {
-   "nome": "KuCoin – Relatório diário do mercado cripto (16/12/2026)",
-   "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-16-2026"
+   "nome": "Gate News – Fluxo dos ETFs em 16/12 (dados Farside)",
+   "url": "https://www.gate.com/news/detail/us-bitcoin-spot-etf-sees-2816m-outflow-overnight-ethereum-etf-drops-12m-on-26326799"
   },
   {
-   "nome": "FinFly – Preços do bitcoin e cripto em 16/12/2026",
-   "url": "https://finfly.news/en/crypto/crypto-prices-2026-12-16"
+   "nome": "CoinGabbar – Bitcoin e índice de medo (17/12/2026)",
+   "url": "https://www.coingabbar.com/en/bitcoin-price-prediction-btc-45k-channel-breakout"
   },
   {
-   "nome": "The Block – ETFs de bitcoin encerram sequência de saídas com entrada semanal de US$ 571 mi (12/12/2026)",
-   "url": "https://theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042"
+   "nome": "KuCoin – Relatório diário e agenda (17/12/2026)",
+   "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-17-2026"
   },
   {
-   "nome": "Crypto Briefing – Fed sobe juros em 0,25 ponto (09/12/2026)",
-   "url": "https://cryptobriefing.com/fed-rate-hike-inflation-outlook/"
+   "nome": "InsideBitcoins – Fed sobe juros para 4%–4,25% (09/12/2026)",
+   "url": "https://insidebitcoins.com/news/fed-raises-rates-december-2026-bitcoin-below-50000"
   }
  ]
 }
