@@ -1,34 +1,34 @@
 {
- "data": "2026-12-17T10:44:29Z",
- "titulo": "BTC volta aos US$ 45 mil, mas ETFs seguem saindo",
- "texto": "O bitcoin se recuperou e era negociado perto de US$ 44,9 mil na manhã desta quinta (17/12), alta de 2,7% em 24 horas, e o ether estava em cerca de US$ 1.404 (+3,2%), mas o BTC ainda acumula queda de cerca de 31% em 30 dias. Os ETFs de bitcoin dos EUA perderam US$ 281,6 milhões na quarta (16/12), o quinto pregão seguido de saídas (cerca de US$ 1,06 bilhão no total), e os de ether perderam US$ 12 milhões. O clima ainda é de medo extremo (índice em 9 de 100, segundo a CoinGlass), depois de o Fed subir os juros em 9/12 e sinalizar que eles podem subir mais em 2027. A estatística histórica do app não pôde ser consultada hoje; confira no app, lembrando que são dados do passado e não garantia.",
+ "data": "2026-12-18T10:43:50Z",
+ "titulo": "BTC perto de US$ 44,5 mil; ETFs de bitcoin saem pelo 6º dia",
+ "texto": "O bitcoin operava perto de US$ 44,5 mil na manhã desta sexta (18/12), ainda cerca de 32% abaixo do que valia um mês atrás, e o ether perto de US$ 1.430, com alta de mais de 5% em 24 horas. Os ETFs de bitcoin dos EUA perderam US$ 89,4 milhões na quinta (17/12), o sexto dia seguido de saídas (cerca de US$ 1,15 bilhão desde 10/12), enquanto os de ether tiveram entrada de US$ 49,2 milhões. O clima segue de medo extremo (índice em 8 de 100 na leitura de 17/12), depois de o Fed subir os juros em 9/12 e indicar mais altas em 2027, e hoje o Banco do Japão deve elevar os seus. A estatística histórica do app não pôde ser consultada hoje; confira no app, lembrando que são dados do passado e não garantia.",
  "pontos": [
-  "Hoje (17/12): pedidos de seguro-desemprego nos EUA (10h30 de Brasília) e decisões de juros do Banco Central Europeu e do Banco da Inglaterra.",
-  "Sexta (18/12): decisão de juros do Banco do Japão.",
-  "Fluxo dos ETFs: ver se a sequência de cinco dias de saídas do bitcoin é interrompida.",
-  "Desbloqueios de tokens: CRO e SPK hoje (17/12); ZRO e BR no domingo (20/12).",
-  "Próxima reunião do Fed: 26 e 27 de janeiro de 2027."
+  "Hoje (18/12): decisão de juros do Banco do Japão; 70 de 70 economistas consultados esperam alta de 0,25 ponto, de 1,25% para 1,50%.",
+  "Também hoje (18/12): resultado trimestral da Micron, que costuma mexer com as bolsas de tecnologia e, por tabela, com o cripto.",
+  "Fluxo dos ETFs: ver se a sequência de seis dias de saídas do bitcoin é interrompida; os de ether voltaram a receber dinheiro.",
+  "Níveis citados por analistas: resistência perto de US$ 45 mil e suporte entre US$ 42,5 mil e US$ 43 mil no bitcoin.",
+  "Domingo (20/12): desbloqueio de tokens ZRO (3,92% da oferta em circulação) e BR (13,69%)."
  ],
  "fontes": [
   {
-   "nome": "TechBullion – Mercado cripto hoje (17/12/2026)",
-   "url": "https://techbullion.com/crypto-markets-today-bitcoin-45000-etf-outflows-17-december-2026/"
+   "nome": "The Crypto Basic – ETFs de bitcoin perdem US$ 1,15 bi em seis pregões (18/12/2026, dados Farside)",
+   "url": "https://thecryptobasic.com/2026/12/18/bitcoin-etfs-lose-1-15-billion-in-six-trading-days-as-ethereum-etfs-attract-49-million"
   },
   {
-   "nome": "Gate News – Fluxo dos ETFs em 16/12 (dados Farside)",
-   "url": "https://www.gate.com/news/detail/us-bitcoin-spot-etf-sees-2816m-outflow-overnight-ethereum-etf-drops-12m-on-26326799"
+   "nome": "Eurasia Business News – Mercado cripto hoje (18/12/2026)",
+   "url": "https://eurasiabusinessnews.com/2026/12/18/crypto-market-today-december-18-2026-bitcoin-holds-above-44500-as-ethereum-leads-the-rebound/"
   },
   {
-   "nome": "CoinGabbar – Bitcoin e índice de medo (17/12/2026)",
-   "url": "https://www.coingabbar.com/en/bitcoin-price-prediction-btc-45k-channel-breakout"
+   "nome": "KuCoin – Relatório diário de 18/12/2026",
+   "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-18-2026"
   },
   {
-   "nome": "KuCoin – Relatório diário e agenda (17/12/2026)",
-   "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-17-2026"
+   "nome": "Fortune – Preço do bitcoin em 16/12/2026",
+   "url": "https://fortune.com/article/price-of-bitcoin-12-16-2026/"
   },
   {
-   "nome": "InsideBitcoins – Fed sobe juros para 4%–4,25% (09/12/2026)",
-   "url": "https://insidebitcoins.com/news/fed-raises-rates-december-2026-bitcoin-below-50000"
+   "nome": "The Block – Fed sobe juros em 9/12/2026",
+   "url": "https://www.theblock.co/news/markets/2026-12-09-bitcoin-ether-walk-back-gains-fed-raises-rates-despite-trump-demands-for-cuts-452807"
   }
  ]
 }
