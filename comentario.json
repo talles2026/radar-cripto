@@ -1,38 +1,34 @@
 {
- "data": "2026-12-19T10:44:11Z",
- "titulo": "BTC volta a US$ 47 mil, alta de 5% em 24 horas",
- "texto": "O bitcoin negociava perto de US$ 47 mil na manhã deste sábado (19/12), com alta de cerca de 5% em 24 horas, e o ether perto de US$ 1.560, subindo perto de 9%. É um respiro depois de semanas de queda: o bitcoin ainda está bem abaixo do que valia no início de dezembro, num clima de medo, com o Fed tendo subido os juros em 9/12 e indicado mais altas em 2027. Os ETFs de bitcoin dos EUA acumularam cerca de US$ 1,15 bilhão em saídas entre 10 e 17/12, enquanto os de ether tiveram entrada de cerca de US$ 49 milhões em 17/12. A estatística histórica do app não pôde ser consultada hoje; confira no app, lembrando que são dados do passado e não garantia.",
+ "data": "2026-12-20T10:44:04Z",
+ "titulo": "BTC recua a US$ 46,4 mil após alta de sábado",
+ "texto": "O bitcoin negociava perto de US$ 46,4 mil na manhã deste domingo (20/12), queda de cerca de 1,2% em 24 horas, e o ether perto de US$ 1.545, também cerca de 1% menor. É uma devolução parcial da alta de sábado, quando o BTC chegou a passar de US$ 47 mil, e o volume do mercado caiu quase 47% no dia, típico de fim de semana. Os ETFs de bitcoin dos EUA tiveram saídas de cerca de US$ 902 milhões entre 14 e 18/12, e só na sexta (18/12) entrou um pequeno valor (US$ 12,6 milhões), encerrando seis dias de saídas; os de ether somaram entrada de cerca de US$ 48 milhões na semana. A estatística histórica do app para o BTC não pôde ser consultada hoje; confira no app, lembrando que são dados do passado e não garantia.",
  "pontos": [
-  "Fluxo dos ETFs (dados de 17/12): ver se a sequência de seis dias de saídas do bitcoin é interrompida; os de ether voltaram a receber dinheiro.",
-  "Segunda (21/12) é o próximo pregão nos EUA, onde operam os ETFs; a alta de fim de semana pode ser testada na abertura.",
+  "Segunda (21/12): próximo pregão nos EUA; o fluxo dos ETFs de BTC e ETH desse dia sai na terça e mostra se as saídas voltam.",
   "Quarta (23/12): PCE (inflação preferida do Fed) e PIB dos EUA; quinta (24/12): pedidos de seguro-desemprego.",
-  "Juros: a próxima decisão do Fed é só em 27/01/2027; até lá, dados de inflação e emprego guiam as apostas.",
-  "Alta de fim de semana, com pouco volume, costuma ser menos firme; vale acompanhar se o preço se sustenta."
+  "Sexta (25/12): vencimento trimestral de opções de bitcoin, que pode aumentar a oscilação; liquidez baixa nas festas.",
+  "Faixas citadas por analistas: suporte perto de US$ 46 mil e resistência entre US$ 47,4 mil e US$ 48,5 mil.",
+  "Próxima decisão de juros do Fed: 27/01/2027; até lá, dados de inflação e emprego guiam as apostas."
  ],
  "fontes": [
   {
-   "nome": "CoinCodex – Atualização diária do mercado (19/12/2026)",
-   "url": "https://coincodex.com/article/97242/daily-market-update-for-december-19-2026"
+   "nome": "CoinCodex – Atualização diária do mercado (20/12/2026)",
+   "url": "https://coincodex.com/article/97250/daily-market-update-for-december-20-2026"
   },
   {
-   "nome": "UkrMedia – Bitcoin e Ethereum (19/12/2026)",
-   "url": "https://ukrmedia.news/en/economics/bitcoin-ethereum-price-december-19-2026/"
+   "nome": "MarketAlleys – Agenda de 20/12/2026",
+   "url": "https://www.marketalleys.com/post/marketalleys-daily-brief-2026-12-20"
   },
   {
-   "nome": "CoinGabbar – Preços sobem, fluxos de ETFs (dados SoSoValue)",
-   "url": "https://www.coingabbar.com/en/crypto-news-today-bitcoin-ethereum-rebound-etf-flows-and-risks"
+   "nome": "The Crypto Times – ETFs de bitcoin e ether (dados SoSoValue)",
+   "url": "https://www.cryptotimes.io/2026/12/20/bitcoin-etfs-shed-902m-in-five-days-as-ether-funds-attract-new-money/"
   },
   {
-   "nome": "MarketAlleys – Agenda de 19/12/2026",
-   "url": "https://www.marketalleys.com/post/marketalleys-daily-brief-2026-12-19"
+   "nome": "CryptoTicker – BTC acima de US$ 47 mil, fim da sequência de saídas",
+   "url": "https://cryptoticker.io/en/bitcoin-price-tops-47000-as-etf-outflows-end-and-shorts-liquidated/"
   },
   {
-   "nome": "Cointelegraph – Fed sobe juros em 0,25 ponto (9/12/2026)",
-   "url": "https://cointelegraph.com/news/fed-raises-interest-rates-25-basis-points-crypto-investors-eye-2027-outlook"
-  },
-  {
-   "nome": "Cointelegraph – Inflação dos EUA em 3,7% (10/12/2026)",
-   "url": "https://cointelegraph.com/news/us-inflation-cpi-november-little-relief-battered-crypto-markets"
+   "nome": "FX Leaders – Bitcoin Market Brief (20/12/2026)",
+   "url": "https://fxleaders.com/news/2026/12/20/bitcoin-market-brief-dollar-strength-keeps-btc-below-47k-as-2026-winds-down"
   }
  ]
 }
