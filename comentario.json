@@ -1,34 +1,26 @@
 {
- "data": "2026-12-20T10:44:04Z",
- "titulo": "BTC recua a US$ 46,4 mil após alta de sábado",
- "texto": "O bitcoin negociava perto de US$ 46,4 mil na manhã deste domingo (20/12), queda de cerca de 1,2% em 24 horas, e o ether perto de US$ 1.545, também cerca de 1% menor. É uma devolução parcial da alta de sábado, quando o BTC chegou a passar de US$ 47 mil, e o volume do mercado caiu quase 47% no dia, típico de fim de semana. Os ETFs de bitcoin dos EUA tiveram saídas de cerca de US$ 902 milhões entre 14 e 18/12, e só na sexta (18/12) entrou um pequeno valor (US$ 12,6 milhões), encerrando seis dias de saídas; os de ether somaram entrada de cerca de US$ 48 milhões na semana. A estatística histórica do app para o BTC não pôde ser consultada hoje; confira no app, lembrando que são dados do passado e não garantia.",
+ "data": "2026-12-21T10:43:52Z",
+ "titulo": "BTC perto de US$ 45,7 mil com medo extremo",
+ "texto": "O bitcoin negociava perto de US$ 45,7 mil nesta segunda (21/12), queda de cerca de 1,4% em 24 horas, e o ether perto de US$ 1.513, cerca de 2% menor. O clima segue de medo: o índice Fear & Greed estava em 14 de 100 (era 6 há uma semana). Os ETFs de bitcoin dos EUA tiveram saída líquida de cerca de US$ 902 milhões na semana até 18/12, e só na sexta entrou um valor pequeno (US$ 12,6 milhões). O pano de fundo é de juros altos: o Fed subiu a taxa para 4% a 4,25% em 9/12 e indicou mais duas altas em 2027, o que pesa sobre ativos de risco como o cripto. A estatística histórica do app para BTC e ETH não pôde ser consultada hoje (acesso bloqueado nesta execução); confira no app, lembrando que é dado do passado e não garantia.",
  "pontos": [
-  "Segunda (21/12): próximo pregão nos EUA; o fluxo dos ETFs de BTC e ETH desse dia sai na terça e mostra se as saídas voltam.",
-  "Quarta (23/12): PCE (inflação preferida do Fed) e PIB dos EUA; quinta (24/12): pedidos de seguro-desemprego.",
-  "Sexta (25/12): vencimento trimestral de opções de bitcoin, que pode aumentar a oscilação; liquidez baixa nas festas.",
-  "Faixas citadas por analistas: suporte perto de US$ 46 mil e resistência entre US$ 47,4 mil e US$ 48,5 mil.",
-  "Próxima decisão de juros do Fed: 27/01/2027; até lá, dados de inflação e emprego guiam as apostas."
+  "ETFs de bitcoin: observar se as saídas voltam depois da pequena entrada de 18/12; os números saem a cada pregão nos EUA.",
+  "Juros: o Fed projeta duas altas de 0,25 ponto em 2027; qualquer dado de inflação ou emprego acima do esperado tende a pesar no cripto.",
+  "Faixa de preço das últimas 24h: entre cerca de US$ 45,5 mil e US$ 47,3 mil.",
+  "Segurança: hacks somam recorde de cerca de US$ 10 bi em 2026, e novos ataques (ex.: Kai Finance, na Sui) foram noticiados hoje; cuidado com protocolos pouco conhecidos.",
+  "Feriados de fim de ano costumam ter menos liquidez e movimentos mais bruscos; o calendário exato de dados dos EUA não foi confirmado hoje."
  ],
  "fontes": [
   {
-   "nome": "CoinCodex – Atualização diária do mercado (20/12/2026)",
-   "url": "https://coincodex.com/article/97250/daily-market-update-for-december-20-2026"
+   "nome": "Crypto Times – Bitcoin Price Today (21/12/2026)",
+   "url": "https://www.cryptotimes.io/2026/12/21/bitcoin-price-today-btc-hovers-at-45k-amid-extreme-fear-mixed-etf-flows-and-elevated-india-premium/"
   },
   {
-   "nome": "MarketAlleys – Agenda de 20/12/2026",
-   "url": "https://www.marketalleys.com/post/marketalleys-daily-brief-2026-12-20"
+   "nome": "CoinCodex – Daily Market Update (21/12/2026)",
+   "url": "https://coincodex.com/article/97258/daily-market-update-for-december-21-2026"
   },
   {
-   "nome": "The Crypto Times – ETFs de bitcoin e ether (dados SoSoValue)",
-   "url": "https://www.cryptotimes.io/2026/12/20/bitcoin-etfs-shed-902m-in-five-days-as-ether-funds-attract-new-money/"
-  },
-  {
-   "nome": "CryptoTicker – BTC acima de US$ 47 mil, fim da sequência de saídas",
-   "url": "https://cryptoticker.io/en/bitcoin-price-tops-47000-as-etf-outflows-end-and-shorts-liquidated/"
-  },
-  {
-   "nome": "FX Leaders – Bitcoin Market Brief (20/12/2026)",
-   "url": "https://fxleaders.com/news/2026/12/20/bitcoin-market-brief-dollar-strength-keeps-btc-below-47k-as-2026-winds-down"
+   "nome": "Cointelegraph – US inflation CPI November (10/12/2026)",
+   "url": "https://cointelegraph.com/news/us-inflation-cpi-november-little-relief-battered-crypto-markets"
   }
  ]
 }
