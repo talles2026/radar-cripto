@@ -1,26 +1,25 @@
 {
- "data": "2026-12-21T10:43:52Z",
- "titulo": "BTC perto de US$ 45,7 mil com medo extremo",
- "texto": "O bitcoin negociava perto de US$ 45,7 mil nesta segunda (21/12), queda de cerca de 1,4% em 24 horas, e o ether perto de US$ 1.513, cerca de 2% menor. O clima segue de medo: o índice Fear & Greed estava em 14 de 100 (era 6 há uma semana). Os ETFs de bitcoin dos EUA tiveram saída líquida de cerca de US$ 902 milhões na semana até 18/12, e só na sexta entrou um valor pequeno (US$ 12,6 milhões). O pano de fundo é de juros altos: o Fed subiu a taxa para 4% a 4,25% em 9/12 e indicou mais duas altas em 2027, o que pesa sobre ativos de risco como o cripto. A estatística histórica do app para BTC e ETH não pôde ser consultada hoje (acesso bloqueado nesta execução); confira no app, lembrando que é dado do passado e não garantia.",
+ "data": "2026-12-22T10:44:16Z",
+ "titulo": "BTC perto de US$ 45,5 mil e medo no mercado",
+ "texto": "O bitcoin fechou o domingo (20/12) perto de US$ 46,5 mil, queda de cerca de 1% a 1,6% em 24 horas, e hoje aparece perto de US$ 45,5 mil; o ether está perto de US$ 1,5 mil. O clima é de medo: o índice Fear & Greed estava em 13 de 100 no domingo (chegou a 5 em meados de dezembro). Os ETFs de bitcoin dos EUA tiveram seis pregões seguidos de saída (cerca de US$ 1,15 bi entre 10 e 17/12) e só em 18/12 entrou um valor pequeno (US$ 12,6 milhões). O Fed subiu os juros para 4% a 4,25% em 9/12 e o mercado vê cerca de 85% de chance de nova alta em janeiro, o que pesa sobre ativos de risco. A estatística histórica do app para BTC e ETH não pôde ser lida hoje (acesso bloqueado nesta execução); consulte no app, lembrando que é dado do passado e não garantia.",
  "pontos": [
-  "ETFs de bitcoin: observar se as saídas voltam depois da pequena entrada de 18/12; os números saem a cada pregão nos EUA.",
-  "Juros: o Fed projeta duas altas de 0,25 ponto em 2027; qualquer dado de inflação ou emprego acima do esperado tende a pesar no cripto.",
-  "Faixa de preço das últimas 24h: entre cerca de US$ 45,5 mil e US$ 47,3 mil.",
-  "Segurança: hacks somam recorde de cerca de US$ 10 bi em 2026, e novos ataques (ex.: Kai Finance, na Sui) foram noticiados hoje; cuidado com protocolos pouco conhecidos.",
-  "Feriados de fim de ano costumam ter menos liquidez e movimentos mais bruscos; o calendário exato de dados dos EUA não foi confirmado hoje."
+  "Quarta (23/12), 8h30 de Nova York: saem a inflação PCE de novembro e o PIB do 3º trimestre dos EUA; resultado acima do esperado tende a pesar no cripto.",
+  "ETFs de bitcoin: ver se a pequena entrada de 18/12 se repete ou se as saídas voltam; os números saem a cada pregão nos EUA.",
+  "24 e 25/12: mercados dos EUA fecham cedo e depois param; fim de ano costuma ter menos liquidez e movimentos mais bruscos. Há também grande vencimento de opções de bitcoin no fim da semana.",
+  "13/01/2027: inflação (CPI) de dezembro; 26 e 27/01/2027: reunião do Fed, onde o mercado já precifica nova alta de juros."
  ],
  "fontes": [
   {
-   "nome": "Crypto Times – Bitcoin Price Today (21/12/2026)",
-   "url": "https://www.cryptotimes.io/2026/12/21/bitcoin-price-today-btc-hovers-at-45k-amid-extreme-fear-mixed-etf-flows-and-elevated-india-premium/"
+   "nome": "BBN Times – Bitcoin Price Today (20/12/2026)",
+   "url": "https://www.bbntimes.com/financial/bitcoin-price-today-btc-holds-near-46-500-as-etf-outflows-pause-and-extreme-fear-lingers-before-christmas"
   },
   {
-   "nome": "CoinCodex – Daily Market Update (21/12/2026)",
-   "url": "https://coincodex.com/article/97258/daily-market-update-for-december-21-2026"
-  },
-  {
-   "nome": "Cointelegraph – US inflation CPI November (10/12/2026)",
+   "nome": "Cointelegraph – Inflação dos EUA em novembro",
    "url": "https://cointelegraph.com/news/us-inflation-cpi-november-little-relief-battered-crypto-markets"
+  },
+  {
+   "nome": "KuCoin – Fed e CPI de novembro",
+   "url": "https://www.kucoin.com/blog/fed-hawkish-stance-november-cpi-january-rate-hike"
   }
  ]
 }
