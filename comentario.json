@@ -1,25 +1,30 @@
 {
- "data": "2026-12-22T10:44:16Z",
- "titulo": "BTC perto de US$ 45,5 mil e medo no mercado",
- "texto": "O bitcoin fechou o domingo (20/12) perto de US$ 46,5 mil, queda de cerca de 1% a 1,6% em 24 horas, e hoje aparece perto de US$ 45,5 mil; o ether está perto de US$ 1,5 mil. O clima é de medo: o índice Fear & Greed estava em 13 de 100 no domingo (chegou a 5 em meados de dezembro). Os ETFs de bitcoin dos EUA tiveram seis pregões seguidos de saída (cerca de US$ 1,15 bi entre 10 e 17/12) e só em 18/12 entrou um valor pequeno (US$ 12,6 milhões). O Fed subiu os juros para 4% a 4,25% em 9/12 e o mercado vê cerca de 85% de chance de nova alta em janeiro, o que pesa sobre ativos de risco. A estatística histórica do app para BTC e ETH não pôde ser lida hoje (acesso bloqueado nesta execução); consulte no app, lembrando que é dado do passado e não garantia.",
+ "data": "2026-12-23T10:44:09Z",
+ "titulo": "BTC volta perto de US$ 47 mil antes da inflação",
+ "texto": "O bitcoin subiu de uma mínima de cerca de US$ 44,4 mil na segunda (21/12) para perto de US$ 47 mil nesta quarta (23/12), com máxima perto de US$ 49,5 mil na véspera; ainda assim, o índice Fear & Greed marcava 12 de 100 (medo extremo) na terça. Os ETFs de bitcoin dos EUA tiveram saída de cerca de US$ 216,6 milhões na segunda e de US$ 77,3 milhões na terça, e dezembro soma saída de quase US$ 1,9 bilhão. O Fed subiu os juros para 4,00%–4,25% em 9/12, e hoje saem a inflação PCE e o PIB dos EUA, que podem mexer com o mercado. A estatística histórica do app para BTC e ETH não pôde ser lida hoje (o acesso à fonte não foi liberado nesta execução); consulte no app, lembrando que é dado do passado e não garantia.",
  "pontos": [
-  "Quarta (23/12), 8h30 de Nova York: saem a inflação PCE de novembro e o PIB do 3º trimestre dos EUA; resultado acima do esperado tende a pesar no cripto.",
-  "ETFs de bitcoin: ver se a pequena entrada de 18/12 se repete ou se as saídas voltam; os números saem a cada pregão nos EUA.",
-  "24 e 25/12: mercados dos EUA fecham cedo e depois param; fim de ano costuma ter menos liquidez e movimentos mais bruscos. Há também grande vencimento de opções de bitcoin no fim da semana.",
-  "13/01/2027: inflação (CPI) de dezembro; 26 e 27/01/2027: reunião do Fed, onde o mercado já precifica nova alta de juros."
+  "Hoje (23/12), 8h30 em Nova York: PCE de novembro (esperado: núcleo +0,2% no mês e 3,3% em 12 meses) e PIB do 3º tri dos EUA; número acima do esperado reforça a aposta em nova alta de juros.",
+  "Sexta (25/12), 08h00 UTC: vencimento trimestral de opções de bitcoin, estimado entre US$ 9 bi e US$ 12 bi conforme a fonte; costuma aumentar a oscilação perto da data.",
+  "24/12 os mercados dos EUA fecham mais cedo e 25/12 ficam fechados: fim de ano tem menos liquidez e movimentos mais bruscos.",
+  "ETFs de bitcoin: ver se as saídas continuam ou se voltam entradas; os números saem a cada pregão nos EUA.",
+  "Janeiro de 2027: reunião do Fed, em que o mercado via cerca de 85% de chance de nova alta de juros (segundo uma das fontes)."
  ],
  "fontes": [
   {
-   "nome": "BBN Times – Bitcoin Price Today (20/12/2026)",
-   "url": "https://www.bbntimes.com/financial/bitcoin-price-today-btc-holds-near-46-500-as-etf-outflows-pause-and-extreme-fear-lingers-before-christmas"
+   "nome": "VuFine – Bitcoin Price Today (23/12/2026)",
+   "url": "https://vufine.com/bitcoin-price-today-december-23-2026/"
   },
   {
-   "nome": "Cointelegraph – Inflação dos EUA em novembro",
-   "url": "https://cointelegraph.com/news/us-inflation-cpi-november-little-relief-battered-crypto-markets"
+   "nome": "Crypto Times – PCE de hoje e o bitcoin",
+   "url": "https://www.cryptotimes.io/2026/12/23/feds-pce-data-report-today-what-it-means-for-bitcoin/"
   },
   {
-   "nome": "KuCoin – Fed e CPI de novembro",
-   "url": "https://www.kucoin.com/blog/fed-hawkish-stance-november-cpi-january-rate-hike"
+   "nome": "ANC – Bitcoin e vencimento de opções de Natal",
+   "url": "https://ancstockinvestments.com/blog/2026/12/23/bitcoin-breaks-above-49000-christmas-options-expiry/"
+  },
+  {
+   "nome": "FinanceFeeds – BTC, ETFs e Fear & Greed (22/12)",
+   "url": "https://financefeeds.com/bitcoin-price-44771-tuesday-etf-outflows-return-fear-index-12-bull-51000-bear-40800/"
   }
  ]
 }
