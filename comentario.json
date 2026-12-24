@@ -1,30 +1,30 @@
 {
- "data": "2026-12-23T10:44:09Z",
- "titulo": "BTC volta perto de US$ 47 mil antes da inflação",
- "texto": "O bitcoin subiu de uma mínima de cerca de US$ 44,4 mil na segunda (21/12) para perto de US$ 47 mil nesta quarta (23/12), com máxima perto de US$ 49,5 mil na véspera; ainda assim, o índice Fear & Greed marcava 12 de 100 (medo extremo) na terça. Os ETFs de bitcoin dos EUA tiveram saída de cerca de US$ 216,6 milhões na segunda e de US$ 77,3 milhões na terça, e dezembro soma saída de quase US$ 1,9 bilhão. O Fed subiu os juros para 4,00%–4,25% em 9/12, e hoje saem a inflação PCE e o PIB dos EUA, que podem mexer com o mercado. A estatística histórica do app para BTC e ETH não pôde ser lida hoje (o acesso à fonte não foi liberado nesta execução); consulte no app, lembrando que é dado do passado e não garantia.",
+ "data": "2026-12-24T10:44:01Z",
+ "titulo": "Medo extremo e ETFs em saída na véspera do Natal",
+ "texto": "O bitcoin ronda os US$ 46 mil a US$ 47 mil: fechava perto de US$ 46,5 mil no domingo (20/12) e, segundo a BeInCrypto, acumulava queda de cerca de 3% na semana até 21/12. O índice de medo e ganância estava em 13 de 100 (medo extremo) no domingo, e os ETFs de bitcoin dos EUA seguem com saídas: US$ 216,7 milhões na segunda (21/12) e cerca de US$ 1,9 bilhão em dezembro, enquanto os de ether tiveram entrada de US$ 118,9 milhões em três dias. O Fed subiu os juros em 9/12 e o mercado vê mais de 80% de chance de nova alta em janeiro, o que pesa nos ativos de risco. A estatística do app para BTC e ETH não pôde ser lida hoje (o acesso à fonte não foi liberado nesta execução), então não há sinal histórico para citar; lembre que esse tipo de dado é do passado e não garante nada.",
  "pontos": [
-  "Hoje (23/12), 8h30 em Nova York: PCE de novembro (esperado: núcleo +0,2% no mês e 3,3% em 12 meses) e PIB do 3º tri dos EUA; número acima do esperado reforça a aposta em nova alta de juros.",
-  "Sexta (25/12), 08h00 UTC: vencimento trimestral de opções de bitcoin, estimado entre US$ 9 bi e US$ 12 bi conforme a fonte; costuma aumentar a oscilação perto da data.",
-  "24/12 os mercados dos EUA fecham mais cedo e 25/12 ficam fechados: fim de ano tem menos liquidez e movimentos mais bruscos.",
-  "ETFs de bitcoin: ver se as saídas continuam ou se voltam entradas; os números saem a cada pregão nos EUA.",
-  "Janeiro de 2027: reunião do Fed, em que o mercado via cerca de 85% de chance de nova alta de juros (segundo uma das fontes)."
+  "Hoje (24/12): bolsas dos EUA fecham mais cedo e os futuros de bitcoin da CME de dezembro vencem; amanhã (25/12) as bolsas ficam fechadas, com menos liquidez e movimentos mais bruscos.",
+  "Sexta (25/12), 08h00 UTC: vencimento de opções de bitcoin na Deribit, cerca de US$ 9,7 bilhões em valor, segundo a CryptoTicker (reportagem de 20/12, que se diz compilada com IA); costuma aumentar a oscilação perto da data.",
+  "Resultado do PCE (inflação) e do PIB dos EUA de 23/12: não consegui confirmar os números hoje; vale conferir, pois inflação alta reforça a aposta em alta de juros.",
+  "ETFs: ver se as saídas de bitcoin continuam ou se voltam entradas; os dados saem a cada pregão nos EUA.",
+  "26 e 27/01/2027: próxima reunião do Fed, com alta de juros precificada por mais de 80% do mercado, segundo a BeInCrypto."
  ],
  "fontes": [
   {
-   "nome": "VuFine – Bitcoin Price Today (23/12/2026)",
-   "url": "https://vufine.com/bitcoin-price-today-december-23-2026/"
+   "nome": "BeInCrypto – Eventos dos EUA que podem mexer com o bitcoin antes do Natal (21/12)",
+   "url": "https://beincrypto.com/us-economic-events-bitcoin-christmas-week/"
   },
   {
-   "nome": "Crypto Times – PCE de hoje e o bitcoin",
-   "url": "https://www.cryptotimes.io/2026/12/23/feds-pce-data-report-today-what-it-means-for-bitcoin/"
+   "nome": "Cointelegraph – ETFs de ether e saídas de bitcoin (22/12)",
+   "url": "https://cointelegraph.com/news/ether-etf-three-day-inflow-bitcoin-outflows"
   },
   {
-   "nome": "ANC – Bitcoin e vencimento de opções de Natal",
-   "url": "https://ancstockinvestments.com/blog/2026/12/23/bitcoin-breaks-above-49000-christmas-options-expiry/"
+   "nome": "Cointelegraph – ETFs cripto e a recuperação em 2027 (17/12)",
+   "url": "https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027"
   },
   {
-   "nome": "FinanceFeeds – BTC, ETFs e Fear & Greed (22/12)",
-   "url": "https://financefeeds.com/bitcoin-price-44771-tuesday-etf-outflows-return-fear-index-12-bull-51000-bear-40800/"
+   "nome": "CryptoTicker – Bitcoin e vencimento de opções de Natal (20/12)",
+   "url": "https://cryptoticker.io/en/bitcoin-price-christmas-options-expiry-46000/"
   }
  ]
 }
