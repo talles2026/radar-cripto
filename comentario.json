@@ -1,30 +1,34 @@
 {
- "data": "2026-12-24T10:44:01Z",
- "titulo": "Medo extremo e ETFs em saída na véspera do Natal",
- "texto": "O bitcoin ronda os US$ 46 mil a US$ 47 mil: fechava perto de US$ 46,5 mil no domingo (20/12) e, segundo a BeInCrypto, acumulava queda de cerca de 3% na semana até 21/12. O índice de medo e ganância estava em 13 de 100 (medo extremo) no domingo, e os ETFs de bitcoin dos EUA seguem com saídas: US$ 216,7 milhões na segunda (21/12) e cerca de US$ 1,9 bilhão em dezembro, enquanto os de ether tiveram entrada de US$ 118,9 milhões em três dias. O Fed subiu os juros em 9/12 e o mercado vê mais de 80% de chance de nova alta em janeiro, o que pesa nos ativos de risco. A estatística do app para BTC e ETH não pôde ser lida hoje (o acesso à fonte não foi liberado nesta execução), então não há sinal histórico para citar; lembre que esse tipo de dado é do passado e não garante nada.",
+ "data": "2026-12-25T10:43:54Z",
+ "titulo": "Natal com medo extremo e vencimento de opções",
+ "texto": "O bitcoin gira perto de US$ 47,5 mil a US$ 48,5 mil nesta quinta-feira (24/12), alta de cerca de 1% a 2,4% em 24 horas, segundo CoinGecko e CoinAlertNews; o ether está em torno de US$ 1,54 mil a US$ 1,57 mil. O índice de medo e ganância marcava 13 de 100 (medo extremo), e os ETFs de bitcoin dos EUA tiveram a primeira entrada em dias (US$ 19,8 milhões em 23/12), depois de saídas de US$ 293,9 milhões somadas em 21 e 22/12. Os juros dos EUA seguem como pano de fundo pesado: o Fed subiu a taxa em 9/12 para 4,00%–4,25% e a projeção mediana indica mais duas altas em 2027. A estatística do app para BTC e ETH não pôde ser lida hoje (o acesso à fonte não foi liberado nesta execução), então não há sinal histórico para citar; esse tipo de dado é do passado e não garante nada.",
  "pontos": [
-  "Hoje (24/12): bolsas dos EUA fecham mais cedo e os futuros de bitcoin da CME de dezembro vencem; amanhã (25/12) as bolsas ficam fechadas, com menos liquidez e movimentos mais bruscos.",
-  "Sexta (25/12), 08h00 UTC: vencimento de opções de bitcoin na Deribit, cerca de US$ 9,7 bilhões em valor, segundo a CryptoTicker (reportagem de 20/12, que se diz compilada com IA); costuma aumentar a oscilação perto da data.",
-  "Resultado do PCE (inflação) e do PIB dos EUA de 23/12: não consegui confirmar os números hoje; vale conferir, pois inflação alta reforça a aposta em alta de juros.",
-  "ETFs: ver se as saídas de bitcoin continuam ou se voltam entradas; os dados saem a cada pregão nos EUA.",
-  "26 e 27/01/2027: próxima reunião do Fed, com alta de juros precificada por mais de 80% do mercado, segundo a BeInCrypto."
+  "Hoje (25/12), 08h00 UTC: vencem na Deribit opções de bitcoin de cerca de US$ 9 a 12 bilhões (as fontes divergem no valor); costuma aumentar a oscilação perto do horário.",
+  "Bolsas dos EUA fecharam mais cedo em 24/12 e ficam fechadas em 25/12: sem dados novos de ETFs na sexta e menos liquidez, o que favorece movimentos bruscos. Pregão normal volta em 28/12.",
+  "Suportes e resistências citados por analistas: US$ 45 mil e US$ 48 mil; o bitcoin não conseguiu retomar os US$ 50 mil.",
+  "ETFs: ver se a entrada de 23/12 se repete ou se as saídas (cerca de US$ 2 bilhões em dezembro) voltam quando os EUA reabrirem.",
+  "Juros: o mercado acompanha inflação e emprego dos EUA, já que o Fed sinalizou novas altas em 2027."
  ],
  "fontes": [
   {
-   "nome": "BeInCrypto – Eventos dos EUA que podem mexer com o bitcoin antes do Natal (21/12)",
-   "url": "https://beincrypto.com/us-economic-events-bitcoin-christmas-week/"
+   "nome": "The Coin Republic – Bitcoin e vencimento de opções de Natal (24/12)",
+   "url": "https://www.thecoinrepublic.com/2026/12/24/bitcoin-price-prediction-ahead-of-10b-christmas-options-expiry/"
   },
   {
-   "nome": "Cointelegraph – ETFs de ether e saídas de bitcoin (22/12)",
-   "url": "https://cointelegraph.com/news/ether-etf-three-day-inflow-bitcoin-outflows"
+   "nome": "CoinAlertNews – Bitcoin, Ethereum e Solana antes do vencimento (24/12)",
+   "url": "https://coinalertnews.com/news/2026/12/24/bitcoin-ethereum-solana-options-expiry"
   },
   {
-   "nome": "Cointelegraph – ETFs cripto e a recuperação em 2027 (17/12)",
-   "url": "https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027"
+   "nome": "CryptoTicker – Bitcoin a US$ 47,5 mil, ETFs e opções (24/12)",
+   "url": "https://cryptoticker.io/en/bitcoin-price-47500-etf-inflows-options-expiry/"
   },
   {
-   "nome": "CryptoTicker – Bitcoin e vencimento de opções de Natal (20/12)",
-   "url": "https://cryptoticker.io/en/bitcoin-price-christmas-options-expiry-46000/"
+   "nome": "FinanceFeeds – ETFs cripto com saídas (23/12)",
+   "url": "https://financefeeds.com/crypto-etfs-record-105-2-million-in-outflows-as-bitcoin-and-ethereum-funds-face-withdrawals/"
+  },
+  {
+   "nome": "Cointelegraph – Fed sobe juros em 25 pontos-base (9/12)",
+   "url": "https://cointelegraph.com/news/fed-raises-interest-rates-25-basis-points-crypto-investors-eye-2027-outlook"
   }
  ]
 }
