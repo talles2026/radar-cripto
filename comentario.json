@@ -1,34 +1,34 @@
 {
- "data": "2026-12-25T10:43:54Z",
- "titulo": "Natal com medo extremo e vencimento de opções",
- "texto": "O bitcoin gira perto de US$ 47,5 mil a US$ 48,5 mil nesta quinta-feira (24/12), alta de cerca de 1% a 2,4% em 24 horas, segundo CoinGecko e CoinAlertNews; o ether está em torno de US$ 1,54 mil a US$ 1,57 mil. O índice de medo e ganância marcava 13 de 100 (medo extremo), e os ETFs de bitcoin dos EUA tiveram a primeira entrada em dias (US$ 19,8 milhões em 23/12), depois de saídas de US$ 293,9 milhões somadas em 21 e 22/12. Os juros dos EUA seguem como pano de fundo pesado: o Fed subiu a taxa em 9/12 para 4,00%–4,25% e a projeção mediana indica mais duas altas em 2027. A estatística do app para BTC e ETH não pôde ser lida hoje (o acesso à fonte não foi liberado nesta execução), então não há sinal histórico para citar; esse tipo de dado é do passado e não garante nada.",
+ "data": "2026-12-26T10:43:35Z",
+ "titulo": "Bitcoin perto de US$ 49 mil e medo extremo",
+ "texto": "O bitcoin negociava perto de US$ 48,9 mil na manhã de sábado (26/12), cerca de 2% abaixo do fechamento de sexta, depois de tocar US$ 50,7 mil no Natal; na semana, ainda sobe cerca de 3,9%. As opções de bitcoin de cerca de US$ 9,6 bilhões venceram na Deribit em 25/12 e o índice de medo e ganância está em 15 de 100 (medo extremo). Nos EUA, a inflação de novembro ficou em 3,7% e o Fed subiu os juros para 4%–4,25% em 9/12, o que pesa sobre ativos de risco; os ETFs de bitcoin tiveram entrada de cerca de US$ 20 milhões em 23/12 depois de saídas. A estatística do app para o BTC não pôde ser lida hoje (o acesso à fonte não foi liberado nesta execução), então não há sinal histórico para citar; esse tipo de dado é do passado e não garante nada.",
  "pontos": [
-  "Hoje (25/12), 08h00 UTC: vencem na Deribit opções de bitcoin de cerca de US$ 9 a 12 bilhões (as fontes divergem no valor); costuma aumentar a oscilação perto do horário.",
-  "Bolsas dos EUA fecharam mais cedo em 24/12 e ficam fechadas em 25/12: sem dados novos de ETFs na sexta e menos liquidez, o que favorece movimentos bruscos. Pregão normal volta em 28/12.",
-  "Suportes e resistências citados por analistas: US$ 45 mil e US$ 48 mil; o bitcoin não conseguiu retomar os US$ 50 mil.",
-  "ETFs: ver se a entrada de 23/12 se repete ou se as saídas (cerca de US$ 2 bilhões em dezembro) voltam quando os EUA reabrirem.",
-  "Juros: o mercado acompanha inflação e emprego dos EUA, já que o Fed sinalizou novas altas em 2027."
+  "Segunda (28/12): bolsas dos EUA reabrem e os ETFs de bitcoin voltam a ter dados de fluxo; veja se as entradas continuam ou se as saídas voltam.",
+  "Quarta (30/12), 14h ET: ata da reunião do Fed de 8–9/12, com pistas sobre novas altas de juros em 2027.",
+  "Níveis citados por analistas: suporte perto de US$ 46,1 mil (mínima de 23/12) e resistência perto de US$ 51 mil.",
+  "Quinta (31/12): fechamento do ano, com liquidez baixa no feriado e risco de movimentos bruscos.",
+  "Hoje (26/12): fim do plano de direitos (poison pill) da empresa de tesouraria de BNB, a BNC/CEA Industries; 29/12: prazo das especificações da atualização Hegotá do Ethereum."
  ],
  "fontes": [
   {
-   "nome": "The Coin Republic – Bitcoin e vencimento de opções de Natal (24/12)",
-   "url": "https://www.thecoinrepublic.com/2026/12/24/bitcoin-price-prediction-ahead-of-10b-christmas-options-expiry/"
+   "nome": "FinanceFeeds – Bitcoin a US$ 48,9 mil (26/12)",
+   "url": "https://financefeeds.com/bitcoin-price-48900-saturday-christmas-climb-above-50000-fades-bull-51000-bear-46100/"
   },
   {
-   "nome": "CoinAlertNews – Bitcoin, Ethereum e Solana antes do vencimento (24/12)",
-   "url": "https://coinalertnews.com/news/2026/12/24/bitcoin-ethereum-solana-options-expiry"
+   "nome": "KuCoin – Bitcoin passa de US$ 50,3 mil com vencimento de opções (25/12)",
+   "url": "https://www.kucoin.com/news/flash/bitcoin-surpasses-50-300-on-christmas-day-amid-9-6-billion-options-expiry"
   },
   {
-   "nome": "CryptoTicker – Bitcoin a US$ 47,5 mil, ETFs e opções (24/12)",
-   "url": "https://cryptoticker.io/en/bitcoin-price-47500-etf-inflows-options-expiry/"
+   "nome": "FXStreet – Crypto Today, fluxos de ETFs (24/12)",
+   "url": "https://www.fxstreet.com/cryptocurrencies/news/crypto-today-bitcoin-ethereum-xrp-rebound-amid-mixed-etf-flows-202612241028"
   },
   {
-   "nome": "FinanceFeeds – ETFs cripto com saídas (23/12)",
-   "url": "https://financefeeds.com/crypto-etfs-record-105-2-million-in-outflows-as-bitcoin-and-ethereum-funds-face-withdrawals/"
+   "nome": "BeInCrypto – Inflação e PCE (23/12)",
+   "url": "https://beincrypto.com/us-inflation-bitcoin-stocks-christmas-rally/"
   },
   {
-   "nome": "Cointelegraph – Fed sobe juros em 25 pontos-base (9/12)",
-   "url": "https://cointelegraph.com/news/fed-raises-interest-rates-25-basis-points-crypto-investors-eye-2027-outlook"
+   "nome": "CoinAlertNews – CPI de 3,7% e Fed (10/12)",
+   "url": "https://coinalertnews.com/news/2026/12/10/us-cpi-fed-bitcoin-reaction"
   }
  ]
 }
